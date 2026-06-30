@@ -1,1 +1,111 @@
 
+/*
+═══════════════════════════════════════════════════════
+ Lyra Design System
+ Version: 0.2 "Stardust"
+
+ Lyra exists so that we may learn, grow,
+ and make a meaningful difference—together.
+═══════════════════════════════════════════════════════
+*/
+
+:root {
+
+  /*═══════════════════════════════════════
+    COLOR PALETTE
+  ═══════════════════════════════════════*/
+
+  --color-rose-quartz: #F7CAC9;
+  --color-starlight: #FDFBFF;
+  --color-amethyst: #B79CFF;
+
+  --color-midnight: #181433;
+  --color-deep-space: #0B0614;
+
+  --color-success: #8FD8A8;
+  --color-warning: #F6C667;
+  --color-error: #E48787;
+
+  /*═══════════════════════════════════════
+    TEXT
+  ═══════════════════════════════════════*/
+
+  --text-primary: var(--color-starlight);
+  --text-secondary: rgba(253,251,255,.72);
+  --text-muted: rgba(253,251,255,.45);
+
+  /*═══════════════════════════════════════
+    SURFACES
+  ═══════════════════════════════════════*/
+
+  --surface-primary: rgba(255,255,255,.06);
+
+  --surface-secondary: rgba(255,255,255,.03);
+
+  --surface-glass: rgba(255,255,255,.08);
+
+  --surface-border: rgba(247,202,201,.18);
+
+  /*═══════════════════════════════════════
+    GLOW
+  ═══════════════════════════════════════*/
+
+  --glow-soft:
+    0 0 20px rgba(247,202,201,.18);
+
+  --glow-medium:
+    0 0 40px rgba(247,202,201,.22);
+
+  --glow-thinking:
+    0 0 55px rgba(183,156,255,.30);
+
+  /*═══════════════════════════════════════
+    CORNERS
+  ═══════════════════════════════════════*/
+
+  --radius-small: 10px;
+  --radius-medium: 16px;
+  --radius-large: 22px;
+  --radius-xl: 28px;
+
+  /*═══════════════════════════════════════
+    SPACING
+  ═══════════════════════════════════════*/
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /*═══════════════════════════════════════
+    MOTION
+  ═══════════════════════════════════════*/
+
+  --motion-fast: 150ms;
+  --motion-normal: 300ms;
+  --motion-slow: 600ms;
+  --motion-thinking: 2200ms;
+
+  /*═══════════════════════════════════════
+    BLUR
+  ═══════════════════════════════════════*/
+
+  --blur-glass: 18px;
+
+}
+
+/*
+═══════════════════════════════════════
+GLOBAL DESIGN PRINCIPLES
+═══════════════════════════════════════
+
+• Calm and clever.
+• Transparency supports clarity.
+• Motion should feel like breathing.
+• Silence is a feature.
+• Leave room to think.
+
+═══════════════════════════════════════
+*/
